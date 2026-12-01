@@ -1,5 +1,18 @@
 # Radiant FHIR Resource Transformers Change History
 
+## Release 3.0.0
+
+### Summary
+
+- Emojis: ? x2
+- Categories: Other Changes x2
+
+### New features and changes
+
+- [#142](https://github.com/radiant-network/radiant-fhir-transformers/pull/142) -  :arrow_up: Update sqlonfhir dependency to radiant-newtork/sqlonfhir - [fbefc48e](https://github.com/radiant-network/radiant-fhir-transformers/commit/fbefc48ecb6b861319d403775b34de6ca385b2ad) by [haynescd](https://github.com/haynescd)
+- [#141](https://github.com/radiant-network/radiant-fhir-transformers/pull/141) -  Update transformer to have optional config - [bb4ba280](https://github.com/radiant-network/radiant-fhir-transformers/commit/bb4ba280631555bfedc4890adc1a8726c9936bd9) by [haynescd](https://github.com/haynescd)
+
+
 ## Release 2.2.1
 
 ### Summary
