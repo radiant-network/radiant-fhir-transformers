@@ -14,7 +14,7 @@ classifiers = [
     "Operating System :: Linux",
 ]
 dependencies = [
-  "sqlonfhir>=0.0.2,<0.1",
+  "sqlonfhir @ git+https://github.com/radiant-network/sqlonfhir@0.0.1",
 ]
 
 [dependency-groups]

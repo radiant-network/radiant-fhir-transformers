@@ -293,7 +293,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "sqlonfhir", specifier = ">=0.0.2,<0.1" }]
+requires-dist = [{ name = "sqlonfhir", git = "https://github.com/radiant-network/sqlonfhir?rev=0.0.1" }]
 
 [package.metadata.requires-dev]
 cli = [{ name = "click", specifier = "==8.1.7" }]
@@ -342,14 +342,10 @@ wheels = [
 
 [[package]]
 name = "sqlonfhir"
-version = "0.0.2"
-source = { registry = "https://pypi.org/simple" }
+version = "0.0.3"
+source = { git = "https://github.com/radiant-network/sqlonfhir?rev=0.0.1#a0cde7a860f6cdd2db1015fddef78f698456b728" }
 dependencies = [
     { name = "fhirpathpy" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/f9/e3/b46d06f7b6127d1ac453ca1eb50c5aae0d342fbc2f75ae1d093ffdd3fa4c/sqlonfhir-0.0.2.tar.gz", hash = "sha256:eb105bd2741de28c45928eb1f9b6d680407fd1f1423fb49877ee0d0000fac8e5", size = 4764, upload-time = "2025-09-29T23:22:44.928Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/9d/37/c2b0a2af98c801131a47d97352a3269a80091e3341f2554e08b827b63163/sqlonfhir-0.0.2-py3-none-any.whl", hash = "sha256:1e1f4104d0f49572a7536fbd14277eb927f7869f4eba75d795833013e52e3dbf", size = 5555, upload-time = "2025-09-29T23:22:44.14Z" },
 ]
 
 [[package]]
